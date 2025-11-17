@@ -1,6 +1,7 @@
 // importar img
 import img1 from "../assets/img_1.png";
-
+import img2 from "../assets/img_2.png";
+import img3 from "../assets/img_3.png";
 
 export default function VisaoGeral() {
   return (
@@ -26,8 +27,17 @@ export default function VisaoGeral() {
       </p>
 
       {/* adicionar uma imagem do sistema */}
+      <h3>Dashboard instituto</h3>
       <div className="image-container">
         <img src={img1} alt="Visão Geral do Sistema" className="responsive-image" />
+      </div>
+      <h3>Dashboard municipal</h3>
+      <div className="image-container"> 
+        <img src={img2} alt="Visão Geral do Sistema" className="responsive-image" />
+      </div>
+      <h3>Dashboard profissional</h3>
+      <div className="image-container">
+        <img src={img3} alt="Visão Geral do Sistema" className="responsive-image" />
       </div>
     </section>
   );
