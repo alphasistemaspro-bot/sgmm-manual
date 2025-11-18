@@ -8,92 +8,82 @@ export default function Videos() {
       </p>
 
       <div className="video-grid">
-        {/* 1 */}
+
+        {/* vídeo 1 */}
         <div className="video-card">
           <iframe
             className="video-iframe"
-            src="https://www.youtube.com/embed/TG8cj_4PDeo"
-            title="Município criando paciente e solicitando procedimento"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
+            src="https://drive.google.com/file/d/18g_ZyFL_nX4Dd0g06QX3SwRnmA7tO0kj/preview"
+            title="Vídeo 1 – Município criando paciente e solicitando procedimento"
+            allow="autoplay; clipboard-write; encrypted-media"
             allowFullScreen
           />
           <div className="video-info">
             <h4>1. Município: Criando paciente e solicitando procedimento</h4>
-            <p>
-              Passo a passo para o Município cadastrar o paciente e enviar a
-              solicitação ao Instituto.
-            </p>
+            <p>Passo a passo para o Município cadastrar o paciente e enviar a solicitação.</p>
           </div>
         </div>
 
-        {/* 2 */}
+        {/* vídeo 2 */}
         <div className="video-card">
           <iframe
             className="video-iframe"
-            src="https://www.youtube.com/embed/fKBfLsksqpc"
-            title="Instituto recebendo e encaminhando para o profissional"
+            src="https://drive.google.com/file/d/1FSuvKGEDV_0eipAPsexYyhendDjQ6acD/preview"
+            title="Vídeo 2 – Instituto recebendo procedimento e encaminhando"
+            allow="autoplay; clipboard-write; encrypted-media"
             allowFullScreen
           />
           <div className="video-info">
             <h4>2. Instituto: Recebendo procedimento, aprovando e encaminhando ao profissional</h4>
-            <p>
-              Mostra como o Instituto analisa a solicitação, aprova e direciona ao
-              profissional responsável.
-            </p>
+            <p>Mostra como o Instituto analisa a solicitação e envia para o profissional.</p>
           </div>
         </div>
 
-        {/* 3 */}
+        {/* vídeo 3 */}
         <div className="video-card">
           <iframe
             className="video-iframe"
-            src="https://www.youtube.com/embed/cn9iCF9WdGE"
-            title="Profissional realizando o procedimento"
+            src="https://drive.google.com/file/d/1VtV0cK_vn8leCJ3k7wODJWrfTBR8T4-Q/preview"
+            title="Vídeo 3 – Profissional realizando o procedimento"
+            allow="autoplay; clipboard-write; encrypted-media"
             allowFullScreen
           />
           <div className="video-info">
             <h4>3. Profissional: Recebendo a solicitação e realizando o procedimento</h4>
-            <p>
-              Demonstra como o profissional acessa os dados do paciente, realiza o
-              atendimento e registra o resultado.
-            </p>
+            <p>Demonstra como o profissional acessa os dados e registra o atendimento.</p>
           </div>
         </div>
 
-        {/* 4 */}
+        {/* vídeo 4 */}
         <div className="video-card">
           <iframe
             className="video-iframe"
-            src="https://www.youtube.com/embed/ld9veK85bx8"
-            title="Instituto consolidando o retorno"
+            src="https://drive.google.com/file/d/1dIjP8g5jSGYDXMAKprtgyhZQ3yS02DLp/preview"
+            title="Vídeo 4 – Instituto consolidando o retorno"
+            allow="autoplay; clipboard-write; encrypted-media"
             allowFullScreen
           />
           <div className="video-info">
             <h4>4. Instituto: Recebendo o procedimento realizado e consolidando o retorno</h4>
-            <p>
-              Mostra como o Instituto revisa o resultado do profissional e devolve o
-              retorno final ao Município.
-            </p>
+            <p>Mostra como o Instituto revisa o resultado e envia de volta ao Município.</p>
           </div>
         </div>
 
-        {/* 5 */}
+        {/* vídeo 5 */}
         <div className="video-card">
           <iframe
             className="video-iframe"
-            src="https://www.youtube.com/embed/nycndGtmsU8"
-            title="Município verificando o procedimento finalizado"
+            src="https://drive.google.com/file/d/1UqWHzml8zABIISWZDS7gt32wE_WXmBpG/preview"
+            title="Vídeo 5 – Município verificando o procedimento finalizado"
+            allow="autoplay; clipboard-write; encrypted-media"
             allowFullScreen
           />
           <div className="video-info">
             <h4>5. Município: Verificando o procedimento concluído</h4>
-            <p>
-              Demonstra como o Município visualiza o resultado final e conclui o
-              acompanhamento do caso.
-            </p>
+            <p>Demonstra como o Município visualiza o resultado final e analisa o caso.</p>
           </div>
         </div>
+
       </div>
     </section>
   );
